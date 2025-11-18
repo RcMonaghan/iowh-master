@@ -1,0 +1,19 @@
+﻿public enum Slots
+{
+    Core,
+    Head,
+    Neck,
+    Weapon,
+    Body,
+    Shield,
+    Pants,
+    Belt,
+    Ring,
+    Foot,
+    Chaos,
+    Rune,
+    Orb,
+    Badge,
+    Crest,
+    Other,
+}

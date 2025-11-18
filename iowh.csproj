@@ -1,0 +1,968 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk" ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Users\dajota90\Desktop\New folder\iowh.exe-->
+  <Import Project="packages\ILMerge.3.0.29\build\ILMerge.props" Condition="Exists('packages\ILMerge.3.0.29\build\ILMerge.props')" />
+  <PropertyGroup>
+     <LangVersion>latest</LangVersion>
+     <EnableDefaultCompileItems>False</EnableDefaultCompileItems>
+     <EnableDefaultEmbeddedResourceItems>False</EnableDefaultEmbeddedResourceItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net461</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F7D2177D-FBA5-47F4-9854-7A36651A5B16}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>iOWH</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <ApplicationVersion>1.1.1.1</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <RootNamespace></RootNamespace>
+    <ApplicationIcon>imageIcon.ico</ApplicationIcon>
+    <StartupObject></StartupObject>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.11.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Assistance\DataGridViewProgressColumn.cs" />
+    <Compile Include="Crew\Hitlist.cs" />
+    <Compile Include="Forms\AdminPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\AdminTabs\Camping.cs" />
+    <Compile Include="Forms\BottomTabs\AuggerDistributer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\AdminTabs\Entrusted.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\AdminTabs\Distinguished.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Discord_Mob_Drops.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\AdminTabs\Admin.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Bosses.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Crew.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SettingsTabs\General.cs" />
+    <Compile Include="Forms\ShowAccountsWithItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Donate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CrewData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RequestFeature.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SettingsPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SubmitBug.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RanksInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyDiscord\CommandHandlingService.cs" />
+    <Compile Include="MyDiscord\Modules\CrewStats.cs" />
+    <Compile Include="MyDiscord\Modules\Report.cs" />
+    <Compile Include="MyDiscord\Modules\Drops.cs" />
+    <Compile Include="MyDiscord\DiscordProgram.cs" />
+    <Compile Include="Forms\DgvAccounts.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Augger.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\DiscordTab.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Distributor.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Enhancements.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Misc.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\SetRaider.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Statistics.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Trader.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Inventory.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\ItemSwapper.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Logs.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Mobs.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\PVP.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Quests.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\Skills.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\BottomTabs\WeeklyQuests.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SidebarMode.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SidebarAccountGroups.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SidebarOtherSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SidebarSettings.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\SidePanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Forms\TopPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="iowh\DefaultSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\DefaultPots.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Assistance\Functions.cs" />
+    <Compile Include="Objects\Equipped.cs" />
+    <Compile Include="Raider\AutoGodRaider.cs" />
+    <Compile Include="Raider\Crews.cs" />
+    <Compile Include="Raider\Crew.cs" />
+    <Compile Include="Raider\Camp.cs" />
+    <Compile Include="Raider\CampedGods.cs" />
+    <Compile Include="Raider\MainProgram.cs" />
+    <Compile Include="Ranks\Authenticate.cs" />
+    <Compile Include="Ranks\Rank.cs" />
+    <Compile Include="Servers.cs" />
+    <Compile Include="Doing.cs" />
+    <Compile Include="MoverStatus.cs" />
+    <Compile Include="AccountStatus.cs" />
+    <Compile Include="StartModes.cs" />
+    <Compile Include="SkillState.cs" />
+    <Compile Include="ISMode.cs" />
+    <Compile Include="AutoQuesterModes.cs" />
+    <Compile Include="CauldronActions.cs" />
+    <Compile Include="CondType.cs" />
+    <Compile Include="MobAttackResult.cs" />
+    <Compile Include="Slots.cs" />
+    <Compile Include="ClassSkill.cs" />
+    <Compile Include="FerocitySkill.cs" />
+    <Compile Include="PresSkill.cs" />
+    <Compile Include="AfflictionSkill.cs" />
+    <Compile Include="MiscSkill.cs" />
+    <Compile Include="Skill.cs" />
+    <Compile Include="RaidResult.cs" />
+    <Compile Include="PVPResult.cs" />
+    <Compile Include="SelectedServer.cs" />
+    <Compile Include="ExcelCols.cs" />
+    <Compile Include="TFSwapper\DC\Room_Full.cs" />
+    <Compile Include="TFSwapper\DC\Zones.cs" />
+    <Compile Include="TFSwapper\DC\Zone.cs" />
+    <Compile Include="TFSwapper\DC\Boss.cs" />
+    <Compile Include="TFSwapper\DC\Bosses.cs" />
+    <Compile Include="TFSwapper\DC\Rooms.cs" />
+    <Compile Include="TFSwapper\Quester\AutoQuester.cs" />
+    <Compile Include="TFSwapper\Quester\MultiItemsDistributeList.cs" />
+    <Compile Include="TFSwapper\Quester\DropList.cs" />
+    <Compile Include="TFSwapper\RGAs\LoginArgs.cs" />
+    <Compile Include="TFSwapper\RGAs\Trustee.cs" />
+    <Compile Include="TFSwapper\RGAs\TrusteeList.cs" />
+    <Compile Include="WeeklyQuestStatus.cs" />
+    <Compile Include="EmbeddedAssembly.cs" />
+    <Compile Include="TFSwapper\CreatNewQuestList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainForm.cs" />
+    <Compile Include="TFSwapper\HttpClient.cs" />
+    <Compile Include="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TFSwapper\Logins.cs" />
+    <Compile Include="TFSwapper\Login.cs" />
+    <Compile Include="TFSwapper\Program.cs" />
+    <Compile Include="Forms\OpenInBrowserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TFSwapper\DCAA\AA.cs" />
+    <Compile Include="Forms\StartUpForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TFSwapper\StartUp\Updater.cs" />
+    <Compile Include="TFSwapper\RGAs\MobAttack.cs" />
+    <Compile Include="TFSwapper\RGAs\Account.cs" />
+    <Compile Include="TFSwapper\RGAs\RGA.cs" />
+    <Compile Include="TFSwapper\RGAs\Character.cs" />
+    <Compile Include="TFSwapper\RGAs\RGASList.cs" />
+    <Compile Include="TFSwapper\Outwar\Login.cs" />
+    <Compile Include="TFSwapper\Help\TextSearcher.cs" />
+    <Compile Include="TFSwapper\Quester\AutoQuester_old.cs" />
+    <Compile Include="TFSwapper\Quester\ParallelQuest.cs" />
+    <Compile Include="TFSwapper\Quester\Parallel.cs" />
+    <Compile Include="TFSwapper\Quester\Condition.cs" />
+    <Compile Include="TFSwapper\Quester\QuestList.cs" />
+    <Compile Include="TFSwapper\Quester\MobList.cs" />
+    <Compile Include="TFSwapper\Quester\PVPList.cs" />
+    <Compile Include="TFSwapper\Quester\Step.cs" />
+    <Compile Include="TFSwapper\DC\Areas.cs" />
+    <Compile Include="TFSwapper\DC\Area.cs" />
+    <Compile Include="TFSwapper\DC\AttackMob.cs" />
+    <Compile Include="TFSwapper\DC\Map.cs" />
+    <Compile Include="TFSwapper\DC\Room.cs" />
+    <Compile Include="TFSwapper\DC\MappedRoom.cs" />
+    <Compile Include="TFSwapper\DC\Mobs.cs" />
+    <Compile Include="TFSwapper\DC\Mob.cs" />
+    <Compile Include="TFSwapper\DC\Mover.cs" />
+    <Compile Include="TFSwapper\DC\PathFinder.cs" />
+    <Compile Include="TFSwapper\DC\QuestItems.cs" />
+    <Compile Include="TFSwapper\DC\QuestItem.cs" />
+    <Compile Include="TFSwapper\DC\QuestItemJson.cs" />
+    <Compile Include="TFSwapper\DC\Quests.cs" />
+    <Compile Include="TFSwapper\DC\Quest.cs" />
+    <Compile Include="TFSwapper\DC\SpecialSteps.cs" />
+    <Compile Include="TFSwapper\DC\SpecialStep.cs" />
+    <Compile Include="iowh\DefaultSkills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\SelectByNames.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\Properties\Resources.cs" />
+    <Compile Include="iowh\Properties\Settings.cs" />
+    <Compile Include="iowh\WildernessAttacker\Wilderness.cs" />
+    <Compile Include="iowh\WildernessAttacker\WildernessForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\StartUp\AddSerializedRGAs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ChangesLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\SetRaider\AutoAwarder.cs" />
+    <Compile Include="iowh\SetRaider\Raid.cs" />
+    <Compile Include="iowh\SetRaider\SetRaiderGroup.cs" />
+    <Compile Include="iowh\SetRaider\SetRaider.cs" />
+    <Compile Include="iowh\Sec\ecb.cs" />
+    <Compile Include="iowh\Sec\PCInfo.cs" />
+    <Compile Include="iowh\Sec\IRijndael.cs" />
+    <Compile Include="iowh\Sec\Rijndael.cs" />
+    <Compile Include="iowh\Sec\Server.cs" />
+    <Compile Include="iowh\RGAs\RGACreator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\RGAs\EnterSecWord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\RGAs\LoginWithSess.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\RGAs\RGAFiller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\RGAs\SelectAccountByName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\Quester\ImportQuestList.cs" />
+    <Compile Include="iowh\Quester\dql.cs" />
+    <Compile Include="iowh\PVP\CreateNewPVPList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\PVP\Defender.cs" />
+    <Compile Include="iowh\PVP\PVPAttacker.cs" />
+    <Compile Include="iowh\PVP\PVPAttack.cs" />
+    <Compile Include="iowh\Outwar\Cauldron.cs" />
+    <Compile Include="iowh\Outwar\cItem.cs" />
+    <Compile Include="iowh\Outwar\Item.cs" />
+    <Compile Include="iowh\Outwar\LingsCaster.cs" />
+    <Compile Include="iowh\Outwar\TokensCollector.cs" />
+    <Compile Include="iowh\Outwar\tokensStatus.cs" />
+    <Compile Include="iowh\Outwar\Trader.cs" />
+    <Compile Include="iowh\Outwar\TraderAccount.cs" />
+    <Compile Include="iowh\MobListAttacker\MobAttacker.cs" />
+    <Compile Include="iowh\ItemsSwapperMode\ItemsSwapper.cs" />
+    <Compile Include="iowh\ItemsSwapperMode\ISQuestList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\Help\ComboboxItem.cs" />
+    <Compile Include="iowh\Help\ComboBoxFox.cs" />
+    <Compile Include="iowh\Help\CustomMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\Help\PlaceHolderTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="iowh\Help\Settings2.cs" />
+    <Compile Include="iowh\Help\DefSkills.cs" />
+    <Compile Include="iowh\Help\Setting.cs" />
+    <Compile Include="iowh\Enhances\EnhancesBuyer.cs" />
+    <Compile Include="iowh\Distributor\ItemsDistributor.cs" />
+    <Compile Include="iowh\DC\CauldronItems.cs" />
+    <Compile Include="iowh\DC\CauldronItem.cs" />
+    <Compile Include="iowh\DC\Enhances.cs" />
+    <Compile Include="iowh\DC\Enhancement.cs" />
+    <Compile Include="iowh\DC\Enhancer.cs" />
+    <Compile Include="iowh\DC\JunkItems.cs" />
+    <Compile Include="iowh\DC\JunkItem.cs" />
+    <Compile Include="iowh\DC\MobItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\DC\SetItems.cs" />
+    <Compile Include="iowh\DC\Set.cs" />
+    <Compile Include="iowh\DC\SetRaiderMobs.cs" />
+    <Compile Include="iowh\DC\SetMobs.cs" />
+    <Compile Include="iowh\DC\SetRaiderMob.cs" />
+    <Compile Include="iowh\DC\TraderItemsGroup.cs" />
+    <Compile Include="iowh\DC\TraderItems.cs" />
+    <Compile Include="iowh\DC\Webclient.cs" />
+    <Compile Include="iowh\DCAA\QuestRaid.cs" />
+    <Compile Include="iowh\DCAA\Raid.cs" />
+    <Compile Include="iowh\DataSpreedSheet\frmSpreedSheetData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\DataSpreedSheet\Excel.cs" />
+    <Compile Include="iowh\DataSpreedSheet\ExportDataToSpreedSheet.cs" />
+    <Compile Include="iowh\DailyAndWeeklyQuests\WeeklyQuest.cs" />
+    <Compile Include="iowh\DailyAndWeeklyQuests\WeeklyQuestMode.cs" />
+    <Compile Include="iowh\AppSettings\AccountsGroup.cs" />
+    <Compile Include="iowh\AppSettings\AGAccount.cs" />
+    <Compile Include="iowh\AppSettings\RagePotsOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\AppSettings\RGAGroup.cs" />
+    <Compile Include="iowh\AppSettings\NewSettingsProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iowh\AppSettings\Settings.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Files\Areas.txt" />
+    <Content Include="bin\Debug\Files\Bosses.txt" />
+    <Content Include="bin\Debug\Files\Cauldron.txt" />
+    <Content Include="bin\Debug\Files\Enhancements.txt" />
+    <Content Include="bin\Debug\Files\Enhancers.txt" />
+    <Content Include="bin\Debug\Files\JunkItems.txt" />
+    <Content Include="bin\Debug\Files\Mobs.txt" />
+    <Content Include="bin\Debug\Files\QuestItems.txt" />
+    <Content Include="bin\Debug\Files\Quests.txt" />
+    <Content Include="bin\Debug\Files\SetItems.txt" />
+    <Content Include="bin\Debug\Files\SetRaider.txt" />
+    <Content Include="bin\Debug\Files\SpecialSteps.txt" />
+    <Content Include="bin\Debug\Files\TraderItems.txt" />
+    <Content Include="bin\Debug\Files\UpdateInfo.txt" />
+    <Content Include="bin\Debug\Files\Zones.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Control Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Desert Lab.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Desert of a Lost Era.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Desert of Oceanview.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Eastern Monument.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Entrance to Control Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Entrance To Mess Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Eight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Five.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Four.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Nine.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room One.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Seven.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Six.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Ten.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Three.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Grind Room Two.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Mess Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Murky Cave Entrance.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Murky Cave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Peaceful Oasis.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Surveillance Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\The Abandoned Desert.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\The Great Monument.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\The Kings Lair.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\The Lost Grind Rooms.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of Johnny.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of King Johnny.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of King Rev.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of King Shadows.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of King Syn.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Tomb of King Zacky.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Valley of Death.txt" />
+    <Content Include="bin\Debug\Files\Zones\Abandoned Desert\Western Monument.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Fabarist Sanctuary.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Fabrindo.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Laboratory of Alchemy.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Lower Badlands.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Szecian Badlands.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Upper Badlands.txt" />
+    <Content Include="bin\Debug\Files\Zones\Badlands\Zimbobist Temple.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Bacaba Volcano.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Beach of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Bridge of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Cliff City.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Entrance to the Castle of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Entrance to the Jungle City.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Jungle of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Jungle Town.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Marsh of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Mountains of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Path to the Volcano of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\Ruins of Bacaba.txt" />
+    <Content Include="bin\Debug\Files\Zones\BROB\The Poison Coral.txt" />
+    <Content Include="bin\Debug\Files\Zones\Castle Torment\Chapel of Necromancy - Castle Torment.txt" />
+    <Content Include="bin\Debug\Files\Zones\Castle Torment\Courtyard - Castle Torment.txt" />
+    <Content Include="bin\Debug\Files\Zones\Castle Torment\Haunted Ballroom - Castle Torment.txt" />
+    <Content Include="bin\Debug\Files\Zones\Castle Torment\The Armory - Castle Torment.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Abandoned Crew HQ.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Bunker Hill.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Compound.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Cross Roads.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Dungeon of Slaughter.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\East Bunker.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Enforcer Headquarters.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Eternal Star Control.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Eternal Star HQ.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Executive Office.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Factory North.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Factory South.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Financial District.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Governors Mansion.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Industrial District.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Landing Pad.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\North Bunker.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Observatory.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Power Control.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Power Crystal.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Reactor Control.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Reactor Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Research Center.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Research Facility.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Residential District.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Scientific District.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Senate House.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Space Port.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Supply Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Under Water District.txt" />
+    <Content Include="bin\Debug\Files\Zones\COES\Water Pump Controls.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Adjoining Chamber - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Defiled Ballroom - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Entry Hall - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Keep Courtyard - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Royal Keep - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\Corrupted Wizard Tower\Throne Room - Corrupted Wizard Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\40s n 9s.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Alsayic Ruins.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Astral Rift.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Back Alley.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Blackheart%27s Bank.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Catacombs Level 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Catacombs Level 3.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Catacombs Level 4.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Catacombs.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Challenge Arena.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Chuggers Palace Bar.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\City Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\City of Corruption.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Construction Site.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dark Jungle.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\DC Enforcers.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Desert Water.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Deserted Land.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Diamond City Coliseum.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Diamond City Gates.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Diamond City Sanctum.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dominic%27s Resturant.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dominics Resturant.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dungeon of Horrors.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dustbowl.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Dusty Glass Tavern.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Emergency Room Hallway.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Emergency Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Farmers Market.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Fat Tony%27s Night Club.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Festering Grove.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Fight Arena.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Forest Clearing.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Forest Compound.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Forest Jungle.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Forgotten Back Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Gladiator Arena.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Hall of the Guardians.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Hallway.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Holy Cathedral.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Hospital Waiting Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Hypnotic Lounge.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Infinite Tower.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Kingpin%27s Office.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 20 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 20 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 30 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 30 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 40 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 40 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 50 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 50 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 60 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 60 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 70 Grind Door.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Level 70 Grind Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Monster Alley.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Morgan%27s Way.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Mushroom Patch.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Mystic Path.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Poker Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rancid%27s Wasteland Camp.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Reel Theater Concession.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Reel Theater.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 100.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 101.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 102.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 103.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 200.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 201.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 202.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 300.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Rm 304.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Room 301.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Smugglers Haven.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Soundweaver Academy.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\South Main St.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Storage Facility.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Storage Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Surgery.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Synge Destruction Area.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\The Foundry.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\The Lost Foundry.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Theater 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Theater 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Throne of Sorcery.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Tinker Shop.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Underground Casino.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Underground Prison.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Wardens Sanctuary.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Water Falls.txt" />
+    <Content Include="bin\Debug\Files\Zones\DC\Winteros.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Champagne Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Epic Secrets.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Hallowed Eve.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Laundry Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Outwar Staff Room 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Outwar Staff Room 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Quivers Sewer HQ.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer - exit.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer - Rare Hole 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer - Rare Hole 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer - Rare hole 3.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer - Rare Hole 4.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer Ramp.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewer.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Sewers Entrance.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Shadow Path.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\test room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\The %27Oval%27 Office.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\The Easter Bunnys House.txt" />
+    <Content Include="bin\Debug\Files\Zones\Deleted\Waterway.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Chamber of Shadows - Den of Thieves.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Chamber of the Bane.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Fordrings Chamber.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Hidden Entryway - Den of Thieves.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Vast Hall - Den of Thieves.txt" />
+    <Content Include="bin\Debug\Files\Zones\Den of Thieves\Weapons Supply Room - Den of Thieves.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Arcane Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Astral Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Astral Ruins.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Death Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Fire Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Holy Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Kinetic Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dimensions\Shadow Dimension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Deep Prison.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Dungeon of Eternal Shadow Forgotten Reliquary.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Dungeon of Eternal Shadow Torture Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Dungeon of Eternal Shadow.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Lair of Nar Zhul.txt" />
+    <Content Include="bin\Debug\Files\Zones\Dungeon of Eternal Shadow\Throne of Nar Zhul.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Baurindo.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Entrance to Eyes of Burn.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Entrance to Gratches.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Eyes of Burn Canyon.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Eyes of Burn Mountains.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Eyes of Burn Road.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Eyes of Burn Sands.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Eyes of Burn.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Gratches.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Great Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Groton Caves.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Lamenwa.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Leaent.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Lukent.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Path to Eyes of Burn.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Rotonwa.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Sandawa.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Solent.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Sundernian.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Surpenwa.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Tuntentian Administrative Wing.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Tuntentian Military Wing.txt" />
+    <Content Include="bin\Debug\Files\Zones\EOB\Tuntentian Service Wing.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Gnomish Laboratory - Sector 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Gnomish Laboratory - Sector 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Gnomish Laboratory - Sector 3.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Security Room 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Security Room 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Security Room 3.txt" />
+    <Content Include="bin\Debug\Files\Zones\Gnomish Laboratory\Security Room 4.txt" />
+    <Content Include="bin\Debug\Files\Zones\Kix Woods\Kix Woods.txt" />
+    <Content Include="bin\Debug\Files\Zones\Kix Woods\Old Diamond Mine.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Armory Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Courtyard to Knight%27s Rest.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Creepy Intersection.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Dark Bend.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Dead End Alcove.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Decrepit Tomb.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Destitute Amphitheater.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Entrance to Knight%27s Haunt.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Entrance to Knight%27s Shield.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Entrance to Knight%27s Skull.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Entrance to Knight%27s Sword.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Ghastly Knight%27s Horror.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Halls of Endless Armor.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Haunted Sepulcher.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Knight%27s Restful Tomb.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Musty Walkway.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Seat of the Rampaging Knight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Seat of the Sloth Knight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Stairs Upward.txt" />
+    <Content Include="bin\Debug\Files\Zones\Knight%27s Horror\Tomb%27s Entrance.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Core of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Cracked Earth.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Cradle of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Crown of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Death Rank Pit.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Death%27s Hallow.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Deep in West Ashfall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\East Ashfall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\East Charland.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Eastern Burning Flight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Core of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Cradle of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Crown of the Phoenix.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to East Charland.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Eastern Burning Flight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Left Hand of the Sun.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Phoenix Plume.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Right Hand of the Sun.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Scorched Southern Remains.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Southern Lava Flow.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Surveillance Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to the Phoenix Plume.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to West Charland.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Entrance to Western Burning Flight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Fire Lord%27s Tomb.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Gaping Fissure.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Hidden Tomb.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Left Hand of the Sun.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Lost in the Expanse.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Phoenix Plume.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Right Hand of the Sun.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\River Path.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Rocky Staircase.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Scorched Southern Remains.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\South Eastern Expanse.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\South Western Expanse.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Southern Lava Flow.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Sun Wastes.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\The Dark Below.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Twisting Labyrinth.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\West Ashfall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\West Charland.txt" />
+    <Content Include="bin\Debug\Files\Zones\Phoenix\Western Burning Flight.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Deck of the Scallywag.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Drowning Quarters.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Entrance to Deck of the Scallywag.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Sealed Cargo Hold.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Sunken Cave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Pirates\Volcanic Grotto.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Haunted Tomb.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Lava Pit.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Main Bay Doors.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Mountain Cave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Plane of Darkness.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Plane of Fire.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Plane of Nature.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Pristine Depths.txt" />
+    <Content Include="bin\Debug\Files\Zones\Planes\Quarantine Station.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Boat House.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Castle Kilanthrope.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Cement Block Company.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Concert Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Court of the Despised.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Deathbat Graveyard.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Gunsmoke%27s Boat.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Hall of Fame.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Mastermind Headquarters Sublevel 1.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Mastermind Headquarters Sublevel 2.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Mastermind Headquarters.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Rallis Waterway.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Slayer Realm.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Sound Labratory.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Statue of Terrance.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Sunken Boat.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Talon Court.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Temple of the Secret Order.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\The Drunken Clam.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\The Fountain of Power.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\The Grand Ballroom.txt" />
+    <Content Include="bin\Debug\Files\Zones\Rallis\Warehouse.txt" />
+    <Content Include="bin\Debug\Files\Zones\Sin Chapel\Sin Chapel - Foyer.txt" />
+    <Content Include="bin\Debug\Files\Zones\Sin Chapel\Sin Chapel - Prayer Hall.txt" />
+    <Content Include="bin\Debug\Files\Zones\Sin Chapel\Sin Chapel - Study of Souls.txt" />
+    <Content Include="bin\Debug\Files\Zones\Smoldering Caverns\Smoldering Caverns.txt" />
+    <Content Include="bin\Debug\Files\Zones\Smoldering Caverns\Special Lab.txt" />
+    <Content Include="bin\Debug\Files\Zones\Smoldering Caverns\Vile Depths.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Captain Evils Orbital Platform.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Captain Evils Throne Room.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Captains Quarters.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Moon Base Apollo.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Moon Base Deimos.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Shutte Port.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Shuttle Port.txt" />
+    <Content Include="bin\Debug\Files\Zones\Space Ranger\Weapons Lab.txt" />
+    <Content Include="bin\Debug\Files\Zones\Spectral Grove\Spectral Grove.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Acirum Freelands.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Deadzone Ave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Hard Iron Saloon.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Ken%27Drals Castle.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\King Ashnars Court.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Mysterious Portal.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Path of Ascension.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Ruins of Old Stizzy.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Stizzy Waterway Keep.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Stizzy Waterway.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\The Dead Ends.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\The Mystical Forge.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\The Underworld.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stizzy\Throne of King Ashnar.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\Arena.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\Gates of Stoneraven.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\Stoneraven Downtown.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\Stoneraven.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\The Down Below.txt" />
+    <Content Include="bin\Debug\Files\Zones\Stone Raven\The Source.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Angelio St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Anger Blvd.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Badlands Path.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Beldam St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Binding Ave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Binding Dr.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Blinding Ave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Broadway St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Canaveral Road.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Carmine St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Franklin Lane.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Industrial way.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Intersection.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Iron Edge St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Main St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Marsh Land.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Nihilim Road.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Orly Ave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Parson%27s Lane.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Path to Diamond City.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pier 1 Rallis.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pier 1 Stizzy.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pier 2 Rallis.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pier 2 Stizzy.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pier 3 Rallis.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Pleasant Ave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Popular St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Red Light Square.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\S Main St Alley.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Subway Station Diamond City.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Subway Station Rallis.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Subway to Broadway St.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Subway to Industrial Way.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Subway Trains.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\TechSound Drive.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\The Bowery.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\The Launch Pad.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Transport Boat.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Trapdoor.txt" />
+    <Content Include="bin\Debug\Files\Zones\Streets\Tremelo Way.txt" />
+    <Content Include="bin\Debug\Files\Zones\The Mystifying Carnival\East Side Carousel.txt" />
+    <Content Include="bin\Debug\Files\Zones\The Mystifying Carnival\Passage to the Northern Grove.txt" />
+    <Content Include="bin\Debug\Files\Zones\The Mystifying Carnival\The Mystifying Carnival.txt" />
+    <Content Include="bin\Debug\Files\Zones\The Mystifying Carnival\The Northern Grove.txt" />
+    <Content Include="bin\Debug\Files\Zones\The Mystifying Carnival\West Side Ferry.txt" />
+    <Content Include="bin\Debug\Files\Zones\Underground Caverns\Breeding Cave.txt" />
+    <Content Include="bin\Debug\Files\Zones\Underground Caverns\Deep Underground Cavern.txt" />
+    <Content Include="bin\Debug\Files\Zones\Underground Caverns\Narrow Pit.txt" />
+    <Content Include="bin\Debug\Files\Zones\Underground Caverns\Underground Cavern.txt" />
+    <Content Include="bin\Debug\Files\Zones\Underground Caverns\Underground Q-SEC Base.txt" />
+    <Content Include="bin\Debug\Files\Zones\Unknown\Gateway to Hell.txt" />
+    <Content Include="bin\Debug\Files\Zones\Unknown\The Damned.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Entrance to the Cliffs.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Garden of Chaos.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Tyrisar City.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Arena.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Caves.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Cliffs.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Garrison.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Wastes.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Veldara Woods.txt" />
+    <Content Include="bin\Debug\Files\Zones\Veldara\Zaldar City.txt" />
+    <Content Include="bin\Debug\Files\Zones\Wonderland\Down The Rabbit Hole.txt" />
+    <Content Include="bin\Debug\Files\Zones\Wonderland\Inner Wonderland Sanctum.txt" />
+    <Content Include="bin\Debug\Files\Zones\Wonderland\Wonderland Gardens.txt" />
+    <Content Include="bin\Debug\Files\Zones\Wonderland\Wonderland.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\ShowAccountsWithItem.resx" />
+    <EmbeddedResource Include="Forms\Donate.resx" />
+    <EmbeddedResource Include="Forms\CrewData.resx" />
+    <EmbeddedResource Include="Forms\RequestFeature.resx" />
+    <EmbeddedResource Include="Forms\SubmitBug.resx" />
+    <EmbeddedResource Include="iowh\DefaultPots.resx" />
+    <EmbeddedResource Include="Forms\RanksInfo.resx" />
+    <EmbeddedResource Include="TFSwapper\CreatNewQuestList.resx" />
+    <EmbeddedResource Include="Forms\LoginForm.resx" />
+    <EmbeddedResource Include="Forms\MainForm.resx" />
+    <EmbeddedResource Include="Forms\OpenInBrowserForm.resx" />
+    <EmbeddedResource Include="Forms\StartUpForm.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="iowh\AppSettings\NewSettingsProfile.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="iowh\AppSettings\RagePotsOptions.resx" />
+    <EmbeddedResource Include="iowh\DataSpreedSheet\frmSpreedSheetData.resx" />
+    <EmbeddedResource Include="iowh\DC\MobItem.resx" />
+    <EmbeddedResource Include="iowh\DefaultSkills.resx" />
+    <EmbeddedResource Include="iowh\Help\CustomMessageBox.resx" />
+    <EmbeddedResource Include="iowh\ItemsSwapperMode\ISQuestList.resx" />
+    <EmbeddedResource Include="iowh\Newtonsoft\Json.dll" />
+    <EmbeddedResource Include="iowh\Properties\Resources.resx" />
+    <EmbeddedResource Include="iowh\PVP\CreateNewPVPList.resx" />
+    <EmbeddedResource Include="iowh\RGAs\EnterSecWord.resx" />
+    <EmbeddedResource Include="iowh\RGAs\LoginWithSess.resx" />
+    <EmbeddedResource Include="iowh\RGAs\RGACreator.resx" />
+    <EmbeddedResource Include="iowh\RGAs\RGAFiller.resx" />
+    <EmbeddedResource Include="iowh\RGAs\SelectAccountByName.resx" />
+    <EmbeddedResource Include="iowh\SelectByNames.resx" />
+    <EmbeddedResource Include="iowh\StartUp\AddSerializedRGAs.resx" />
+    <EmbeddedResource Include="Forms\ChangesLog.resx" />
+    <EmbeddedResource Include="iowh\WildernessAttacker\WildernessForm.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="bin\Debug\Files\lastModified" />
+    <None Include="bin\Debug\iOWH.exe" />
+    <None Include="bin\Debug\iOWH.exe.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\ILMerge.3.0.29\build\ILMerge.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\ILMerge.3.0.29\build\ILMerge.props'))" />
+  </Target>
+  <ItemGroup>
+    <PackageReference Include="AForge" Version="2.2.5" />
+    <PackageReference Include="AForge.Imaging" Version="2.2.5" />
+    <PackageReference Include="AForge.Math" Version="2.2.5" />
+    <PackageReference Include="Discord.Net" Version="2.4.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection">
+      <Version>5.0.1</Version>
+    </PackageReference>
+    <PackageReference Include="Obfuscar" Version="2.2.31">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Tesseract.Net.SDK" Version="1.20.342" />
+  </ItemGroup>
+  <Target Name="ILMerge">
+    <!-- the ILMergePath property points to the location of ILMerge.exe console application -->
+    <Exec Command="$(ILMergeConsolePath) bin\Debug\iOWH.exe  /out:iOWH.exe bin\Debug\Newtonsoft.Json.dll" />
+  </Target>
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Exec Command="; Move all assemblies and related files to lib folder&#xD;&#xA;ROBOCOPY &quot;$(TargetDir) &quot; &quot;$(TargetDir)lib\ &quot; /XF *.exe *.config *.manifest *.nupkg *.pdb /XD lib Data Files  /E /IS /MOVE&#xD;&#xA;if %25errorlevel%25 leq 4 exit 0 else exit %25errorlevel%25" />
+  </Target>
+</Project>
